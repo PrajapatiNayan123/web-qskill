@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QSkill Basic Web - Slab 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="nav"><strong>QSkill • Basic Web Slab 1</strong><nav><a href="#login">Login</a><a href="#spotify">Spotify Tool</a></nav></div></header>
+  <main>
+    <section class="hero"><p>QSkill Internship</p><h1>Basic Web Development — Slab 1</h1><span>HTML • CSS • JavaScript</span></section>
+
+    <section id="login" class="card">
+      <h2>Login Form</h2><p class="muted">JavaScript validation + alert messages.</p>
+      <form id="loginForm" novalidate>
+        <label>Email<input id="email" type="email" placeholder="you@example.com"></label>
+        <label>Password<input id="password" type="password" placeholder="Minimum 6 characters"></label>
+        <button type="submit">Login</button>
+      </form>
+    </section>
+
+    <section id="spotify" class="card">
+      <h2>Spotify Link Utility</h2>
+      <p class="muted">Paste a Spotify song link. The page validates the link and prepares it for a configured RapidAPI provider.</p>
+      <label>Spotify URL<input id="spotifyUrl" type="url" placeholder="https://open.spotify.com/track/..."></label>
+      <button id="checkSpotify">Check Link</button>
+      <div id="spotifyResult" class="result"></div>
+      <div class="notice">RapidAPI integration is provider-specific. Add your authorized RapidAPI endpoint/key in <code>script.js</code>. This demo does not bypass Spotify DRM or download protected copyrighted audio.</div>
+    </section>
+  </main>
+  <footer>QSkill Internship • Slab 1</footer>
+  <script src="script.js"></script>
+</body>
+</html>
